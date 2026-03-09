@@ -1,0 +1,261 @@
+/* IMPORTAR FUENTE DE GOOGLE */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #fdf6ee;
+  background-image: url('img/campus.webp');  
+  background-size: cover;
+  background-attachment: fixed;       
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: #c8591a;
+  color: white;
+  padding: 25px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+/* RELOJ */
+#reloj {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+/* MENU */
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin-top: 20px;
+}
+.menu li {
+  margin: 10px;
+}
+.menu a {
+  text-decoration: none;
+  color: white;
+  padding: 12px 25px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+.menu a:hover {
+  background: #f0a500;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* SLIDER */
+.slider {
+  width: 60%;
+  margin: 40px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Esto fuerza todas las imágenes al mismo tamaño */
+.bxslider li {
+  height: 600px;        
+  overflow: hidden;
+}
+
+.bxslider img {
+  width: 100%;
+  height: 600px;       
+  object-fit: cover;    
+  object-position: center;
+}
+
+/* INFORMACION */
+.info {
+  background: white;
+  width: 60%;
+  margin: auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.1);
+}
+.info h2 {
+  color: #c8591a;
+}
+
+/* MAPA */
+.mapa {
+  display: flex;
+  justify-content: center;
+  margin: 40px auto;
+  width: 60%;
+}
+.mapa iframe {
+  border-radius: 10px;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.2);
+  width: 100%;
+  height: 450px;
+}
+
+/* FOOTER */
+footer {
+  background: #c8591a;
+  color: white;
+  padding: 25px;
+  margin-top: 40px;
+}
+footer button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #f0a500;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+footer button:hover {
+  background: #c8841a;
+  transform: scale(1.05);
+}
+
+/* ESTILOS COMPARTIDOS NOSOTROS Y CONTACTO */
+.pagina-contenido {
+  width: 60%;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+.pagina-contenido h2 {
+  color: #c8591a;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* TARJETAS NOSOTROS */
+.equipo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.tarjeta {
+  background: #fdf6ee;
+  border-left: 5px solid #c8591a;
+  border-radius: 8px;
+  padding: 20px;
+  width: 45%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.tarjeta h3 {
+  margin: 0 0 8px 0;
+  color: #c8591a;
+}
+.tarjeta p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.tarjeta img.foto-perfil {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #c8591a;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+
+/* FORMULARIO CONTACTO */
+.form-grupo {
+  margin-bottom: 18px;
+}
+.form-grupo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #c8591a;
+}
+.form-grupo input,
+.form-grupo textarea,
+.form-grupo select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border 0.3s;
+}
+.form-grupo input:focus,
+.form-grupo textarea:focus,
+.form-grupo select:focus {
+  border-color: #c8591a;
+  outline: none;
+}
+.btn-enviar {
+  background: #c8591a;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+.btn-enviar:hover {
+  background: #f0a500;
+}
+#mensaje-resultado {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  display: none;
+  font-weight: 600;
+  text-align: center;
+}
+.exito {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 768px) {
+  .slider,
+  .info,
+  .mapa {
+    width: 90%;
+  }
+
+  .mapa iframe {
+    width: 100%;
+    height: 300px;
+  }
+
+  .tarjeta {
+    width: 100%;
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Café Anáhuac</title>
+  <link rel="icon" type="image/jpeg" href="img/logocafe.jpeg">
+  <link rel="stylesheet" href="estilos.css">
+  <!-- jQuery -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <!-- bxSlider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+  <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>☕ Café Anáhuac</h1>
+    <div id="reloj"></div>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="slider">
+    <ul class="bxslider">
+      <li><img src="img/cafe1.jpeg" alt="Café 1"></li>
+      <li><img src="img/cafe2.jpeg" alt="Café 2"></li>
+      <li><img src="img/cafe3.jpg" alt="Café 3"></li>
+      <li><img src="img/cafe4.jpg" alt="Café 4"></li>
+    </ul>
+  </section>
+
+  <section class="info">
+    <h2>📍 Dirección</h2>
+    <p>Calle Circuito Universidades No.1 Km. 7 Fraccion 2, 76246 Queretaro</p>
+    <h2>🕐 Horario</h2>
+    <p>Lunes a Viernes: 7:00 AM – 10:00 PM</p>
+  </section>
+
+  <section class="mapa">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6240.66737833159!2d-100.31558092305309!3d20.680331980883366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d35c2e9107bb03%3A0x365420365d90d821!2sUniversidad%20An%C3%A1huac%20Quer%C3%A9taro!5e1!3m2!1ses-419!2smx!4v1772993936968!5m2!1ses-419!2smx"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </section>
+
+  <footer>
+    <p>© 2026 Café Anáhuac. Todos los derechos reservados.</p>
+    <button onclick="irArriba()">⬆ Ir arriba</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
